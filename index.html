@@ -249,6 +249,7 @@
             <li><a href="#skills">Skills</a></li>
             <li><a href="#experience">Experience</a></li>
             <li><a href="#education">Education</a></li>
+            <li><a href="#certifications">Certifications</a></li>
             <li><a href="#contact">Contact</a></li>
         </ul>
     </nav>
@@ -291,7 +292,7 @@
                         <img src="assets/images/pen_stand_photogrammetry.png" alt="Pen Stand Photogrammetry">
                     </div>
                     <div class="flip-card-back">
-                        <p>Applied photogrammetry techniques to capture accurate geometry of the pen stand for inspection validation.</p>
+                        <p>Applied photogrammetry techniques to capture the accurate geometry of the pen stand for inspection validation.</p>
                     </div>
                 </div>
             </div>
@@ -313,47 +314,47 @@
         <h2>Skills</h2>
         <div class="skill">
             <p>SolidWorks</p>
-            <div class="skill-bar"><div class="skill-level" style="width: 100%;"></div></div>
+            <div class="skill-bar"><div class="skill-level" data-width="100%"></div></div>
         </div>
-         <div class="skill">
+        <div class="skill">
             <p>Autocad</p>
-            <div class="skill-bar"><div class="skill-level" style="width: 100%;"></div></div>
+            <div class="skill-bar"><div class="skill-level" data-width="100%"></div></div>
         </div>
-         <div class="skill">
+        <div class="skill">
             <p>Fusion 360</p>
-            <div class="skill-bar"><div class="skill-level" style="width: 100%;"></div></div>
+            <div class="skill-bar"><div class="skill-level" data-width="100%"></div></div>
         </div>
         <div class="skill">
             <p>Python</p>
-            <div class="skill-bar"><div class="skill-level" style="width: 85%;"></div></div>
+            <div class="skill-bar"><div class="skill-level" data-width="85%"></div></div>
         </div>
         <div class="skill">
             <p>MATLAB & SIMULINK</p>
-            <div class="skill-bar"><div class="skill-level" style="width: 75%;"></div></div>
+            <div class="skill-bar"><div class="skill-level" data-width="75%"></div></div>
         </div>
         <div class="skill">
             <p>ANSYS Fluent</p>
-            <div class="skill-bar"><div class="skill-level" style="width: 75%;"></div></div>
+            <div class="skill-bar"><div class="skill-level" data-width="75%"></div></div>
         </div>
         <div class="skill">
             <p>FMEA, 5S, 8D, TPM</p>
-            <div class="skill-bar"><div class="skill-level" style="width: 80%;"></div></div>
+            <div class="skill-bar"><div class="skill-level" data-width="80%"></div></div>
         </div>
         <div class="skill">
             <p>Bambu Studio, Anycubic, Ultimakercura</p>
-            <div class="skill-bar"><div class="skill-level" style="width: 80%;"></div></div>
+            <div class="skill-bar"><div class="skill-level" data-width="80%"></div></div>
         </div>
         <div class="skill">
             <p>Problem-solving & Communication</p>
-            <div class="skill-bar"><div class="skill-level" style="width: 90%;"></div></div>
+            <div class="skill-bar"><div class="skill-level" data-width="90%"></div></div>
         </div>
         <div class="skill">
             <p>Team Collaboration, Documentation, Presentation Skills, Sustainability, Customer Service</p>
-            <div class="skill-bar"><div class="skill-level" style="width: 90%;"></div></div>
+            <div class="skill-bar"><div class="skill-level" data-width="90%"></div></div>
         </div>
-         <div class="skill">
+        <div class="skill">
             <p>Microsoft Office, Google Workspace</p>
-            <div class="skill-bar"><div class="skill-level" style="width: 100%;"></div></div>
+            <div class="skill-bar"><div class="skill-level" data-width="100%"></div></div>
         </div>
     </section>
 
@@ -398,14 +399,14 @@
         <p><strong>MSc Mechanical Engineering</strong> University of Nottingham, UK- Sep 2024 to Nov 2025</p>
         <p><strong>Bachelor's in Mechanical Engineering</strong> Loyola-ICAM College of Engineering and Technology, India - Jul 2018 to Apr 2022</p>
     </section>
+
     <!-- Certification Section -->
-    <section id="Certifications" data-aos="fade-up">
+    <section id="certifications" data-aos="fade-up">
         <h2>Certifications</h2>
         <p><strong>Quality Management System ISO 9001: 2015 </strong> – Alison</p>
         <p><strong>Sustainability Challenge </strong> – University of Nottingham</p>
-        <p><strong>MSc Mechanical Engineering</strong> – University of Nottingham, UK</p>
         <p><strong>Python Programming </strong> – Besant technologies</p>
-
+    </section>
 
     <!-- Contact Section -->
     <section id="contact" data-aos="fade-up">
@@ -432,7 +433,7 @@
             skills.forEach(skill => {
                 const rect = skill.getBoundingClientRect();
                 if (rect.top < window.innerHeight - 50) {
-                    skill.style.width = skill.style.width;
+                    skill.style.width = skill.getAttribute('data-width');
                 }
             });
         });
@@ -461,4 +462,3 @@
 
 </body>
 </html>
-
